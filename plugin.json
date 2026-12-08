@@ -1,7 +1,7 @@
 {
-    "description":  "Use KasNetWallet 0.12.0 on Windows to check a balance, send KAS, sign a personal message, anchor a content hash, and look up a transaction. A TuweIssue pro issue reads this skill for the address, the signature, and an optional anchor txid.",
+    "description":  "Use KasNetWallet 0.12.1 on Windows to check a balance, send KAS, sign a personal message, anchor a content hash, and look up a transaction. A TuweIssue pro issue reads this skill for the address, the signature, and an optional anchor txid.",
     "repository":  "https://github.com/lifeme2027/KasNet-Wallet-Skills",
-    "version":  "0.12.0",
+    "version":  "0.12.1",
     "author":  {
                    "name":  "lifeme2027",
                    "url":  "https://github.com/lifeme2027"

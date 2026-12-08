@@ -1,15 +1,15 @@
 ---
 name: kasnet-wallet
-description: "Use KasNetWallet 0.12.0 on this PC to check a Kaspa balance, send KAS, read fees and network status, create or import a wallet, unlock it, sign a personal message, anchor a content hash, and look up a transaction. For a TuweIssue pro issue, read this skill together with tuwe-issue and return the mainnet address, the signature, and any anchor txid. Use when the user asks for a Kaspa wallet, a balance, a transfer, a payment link, a wallet signature, an anchor, TuweIssue pro, 专业版, or runs /kasnet-wallet. Do not use for TuweZip packing, a .kas payment archive, tuwe_issue, or tuwe_pay_extract."
+description: "Use KasNetWallet 0.12.1 on this PC to check a Kaspa balance, send KAS, read fees and network status, create or import a wallet, unlock it, sign a personal message, anchor a content hash, and look up a transaction. For a TuweIssue pro issue, read this skill together with tuwe-issue and return the mainnet address, the signature, and any anchor txid. Use when the user asks for a Kaspa wallet, a balance, a transfer, a payment link, a wallet signature, an anchor, TuweIssue pro, 专业版, or runs /kasnet-wallet. Do not use for TuweZip packing, a .kas payment archive, tuwe_issue, or tuwe_pay_extract."
 when-to-use: "Kaspa wallet, balance, send, receive, wallet signature, anchor, TuweIssue pro, pro plan, 专业版, 专业版发行, /kasnet-wallet"
-compatibility: "Requires Windows and KasNetWallet 0.12.0. The CLI is KasNetWallet.Cli. The password comes only from the environment variable KASNET_WALLET_PASSWORD."
+compatibility: "Requires Windows and KasNetWallet 0.12.1. The CLI is KasNetWallet.Cli. The password comes only from the environment variable KASNET_WALLET_PASSWORD."
 ---
 
 # KasNetWallet
 
-Use KasNetWallet 0.12.0. The program repository is https://github.com/lifeme2027/KasNetWallet. Run `KasNetWallet.Cli`. On Windows the file name is `KasNetWallet.Cli.exe`.
+Use KasNetWallet 0.12.1. The program repository is https://github.com/lifeme2027/KasNetWallet. Run `KasNetWallet.Cli`. On Windows the file name is `KasNetWallet.Cli.exe`.
 
-Use the copy that is already on PATH. When it is missing, check out that repository at tag `v0.12.0` and run `dotnet build src/KasNetWallet.Cli/KasNetWallet.Cli.csproj -c Release`. The built file is `src/KasNetWallet.Cli/bin/Release/net8.0/KasNetWallet.Cli.exe` inside the checkout. If that project is not in the checkout, stop and tell the user the checkout is not tag v0.12.0.
+Use the copy that is already on PATH. When it is missing, check out that repository at tag `v0.12.1` and run `dotnet build src/KasNetWallet.Cli/KasNetWallet.Cli.csproj -c Release`. The built file is `src/KasNetWallet.Cli/bin/Release/net8.0/KasNetWallet.Cli.exe` inside the checkout. If that project is not in the checkout, stop and tell the user the checkout is not tag v0.12.1.
 
 The keystore is in `%APPDATA%\KasNetWallet`. The password comes only from the environment variable `KASNET_WALLET_PASSWORD` that is already set for the process. Do not put a password, a private key, or a recovery phrase into a command argument, a repository, a log, or a reply. The default network is mainnet. `KASNET_NETWORK=testnet-10` or `--network` selects the test network. `KASNET_RPC_URL` selects the node.
 

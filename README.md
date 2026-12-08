@@ -1,6 +1,6 @@
 # KasNet-Wallet-Skills
 
-Skill packages for KasNetWallet 0.12.0 on Windows. The wallet program is [KasNetWallet](https://github.com/lifeme2027/KasNetWallet), tag `v0.12.0`.
+Skill packages for KasNetWallet 0.12.1 on Windows. The wallet program is [KasNetWallet](https://github.com/lifeme2027/KasNetWallet), tag `v0.12.1`.
 
 The command is `KasNetWallet.Cli`. The keystore is `%APPDATA%\KasNetWallet`. The password comes only from the environment variable `KASNET_WALLET_PASSWORD`.
 
@@ -8,7 +8,7 @@ A TuweIssue pro issue uses this skill together with [Tuwe-Issue-Skills](https://
 
 Each directory's `INSTALL.txt` gives the install path. The full list is in `PACKAGES.txt`.
 
-Version 0.12.0.
+Version 0.12.1.
 
 ## Clients that read SKILL.md
 

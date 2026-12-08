@@ -1,5 +1,5 @@
-KasNetWallet skill packages, version 0.12.0.
-The wallet program is https://github.com/lifeme2027/KasNetWallet at tag v0.12.0.
+KasNetWallet skill packages, version 0.12.1.
+The wallet program is https://github.com/lifeme2027/KasNetWallet at tag v0.12.1.
 The command is KasNetWallet.Cli. The password comes only from KASNET_WALLET_PASSWORD.
 A TuweIssue pro issue also needs tuwe-issue. This skill returns the address, the signature, and an optional anchor txid.
 
