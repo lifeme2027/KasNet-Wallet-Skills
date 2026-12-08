@@ -1,0 +1,1 @@
+Open the settings for the model and paste all of system-prompt.txt into the system message. GPT4All expects plain text here, with no control tokens.

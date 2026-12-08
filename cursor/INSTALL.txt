@@ -1,0 +1,1 @@
+Copy the kasnet-wallet folder to %USERPROFILE%\.cursor\skills\kasnet-wallet, or to .cursor\skills\kasnet-wallet in the project.

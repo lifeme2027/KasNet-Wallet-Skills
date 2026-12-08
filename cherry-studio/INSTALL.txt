@@ -1,0 +1,1 @@
+Create an assistant and paste system-prompt.md into the system prompt. If this version can import Agent Skills, use the kasnet-wallet folder in the same directory.

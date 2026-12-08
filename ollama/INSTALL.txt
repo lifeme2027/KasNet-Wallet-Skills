@@ -1,0 +1,1 @@
+Replace replace-with-local-model on the first line of the Modelfile with a model already installed on this machine, then run this in this directory: ollama create kasnet-wallet -f Modelfile. After that, use ollama run kasnet-wallet.

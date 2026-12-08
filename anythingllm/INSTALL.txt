@@ -1,0 +1,1 @@
+Paste system-prompt.md into the workspace system prompt. An AnythingLLM agent skill is a tool plugin with handler.js, so it cannot carry these wallet steps. This package uses a system prompt instead.

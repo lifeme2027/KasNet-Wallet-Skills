@@ -1,0 +1,1 @@
+Create a prompt or a role and paste all of system-prompt.txt into the prompt body. Chatbox has no separate SKILL.md import.

@@ -1,0 +1,18 @@
+{
+    "repository":  "https://github.com/lifeme2027/KasNet-Wallet-Skills",
+    "license":  "MIT",
+    "keywords":  [
+                     "kasnetwallet",
+                     "kaspa",
+                     "wallet",
+                     "skills",
+                     "windows"
+                 ],
+    "name":  "kasnet-wallet-skills",
+    "description":  "Use KasNetWallet 0.1.11-alpha on Windows to check a balance, send KAS, sign a personal message, anchor a content hash, and look up a transaction. A TuweIssue pro issue reads this skill for the address, the signature, and an optional anchor txid.",
+    "version":  "0.1.11-alpha",
+    "author":  {
+                   "name":  "lifeme2027"
+               },
+    "homepage":  "https://github.com/lifeme2027/KasNetWallet"
+}

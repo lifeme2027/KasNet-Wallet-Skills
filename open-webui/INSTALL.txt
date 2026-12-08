@@ -1,0 +1,1 @@
+In Open WebUI, open Workspace, then Skills, choose Import, and import kasnet-wallet.skill. That file is an archive whose root entry is SKILL.md. You can also use Import folder and select the kasnet-wallet folder.

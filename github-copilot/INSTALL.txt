@@ -1,0 +1,1 @@
+Copy the kasnet-wallet folder to .github\skills\kasnet-wallet in the repository, or to %USERPROFILE%\.copilot\skills\kasnet-wallet.

@@ -1,0 +1,1 @@
+Copy the kasnet-wallet folder to %USERPROFILE%\.gemini\skills\kasnet-wallet, or to .gemini\skills\kasnet-wallet in the project.

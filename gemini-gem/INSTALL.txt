@@ -1,0 +1,1 @@
+Paste instructions.md into the Gem instructions in the Gemini website or app. The Gemini CLI uses the skill folder in the sibling gemini-cli directory.

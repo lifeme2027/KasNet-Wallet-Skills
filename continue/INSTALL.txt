@@ -1,0 +1,1 @@
+Copy kasnet-wallet.md to .continue\rules\kasnet-wallet.md in the project. The description decides when the rule applies. It is not inserted into every chat.

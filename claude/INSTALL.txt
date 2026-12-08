@@ -1,0 +1,1 @@
+Copy the kasnet-wallet folder to %USERPROFILE%\.claude\skills\kasnet-wallet. Claude Code reads the SKILL.md inside it.

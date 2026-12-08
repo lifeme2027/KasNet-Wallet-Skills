@@ -1,0 +1,1 @@
+In the LM Studio sidebar, open the preset menu and choose Import, then import kasnet-wallet.preset.json. This is the preset format LM Studio 0.3 still reads. The system prompt is inference_params.pre_prompt, and the model's chat template is left unchanged. You can also copy the file to %USERPROFILE%\.lmstudio\config-presets.

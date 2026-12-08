@@ -1,0 +1,1 @@
+In LobeChat, import agent.json as an assistant. The role text is config.systemRole. If the import screen does not accept JSON, paste that field into the role setting.

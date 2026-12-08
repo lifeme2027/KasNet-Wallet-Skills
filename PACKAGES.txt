@@ -1,0 +1,32 @@
+KasNetWallet skill packages, version 0.1.11-alpha.
+The wallet program is https://github.com/lifeme2027/KasNetWallet at tag v0.1.11-alpha.
+The command is KasNetWallet.Cli. The password comes only from KASNET_WALLET_PASSWORD.
+A TuweIssue pro issue also needs tuwe-issue. This skill returns the address, the signature, and an optional anchor txid.
+
+Clients that read SKILL.md. Import the kasnet-wallet folder from that directory:
+- grok
+- claude
+- cursor
+- codex
+- gemini-cli
+- github-copilot
+- chatgpt
+- opencode
+
+Local apps and other clients. Use the native file in that directory:
+- lmstudio: kasnet-wallet.preset.json
+- ollama: Modelfile
+- jan: assistant.json
+- open-webui: kasnet-wallet.skill
+- gpt4all: system-prompt.txt
+- anythingllm: system-prompt.md
+- cherry-studio: system-prompt.md, plus the kasnet-wallet folder
+- continue: kasnet-wallet.md
+- cline: kasnet-wallet.md
+- roo-code: kasnet-wallet.md
+- windsurf: kasnet-wallet.md, plus the kasnet-wallet folder
+- lobe-chat: agent.json
+- chatbox: system-prompt.txt
+- gemini-gem: instructions.md
+
+Each directory's INSTALL.txt gives the exact install path.

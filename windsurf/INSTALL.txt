@@ -1,0 +1,1 @@
+Copy kasnet-wallet.md to .windsurf\rules\kasnet-wallet.md in the project. The trigger is model_decision, so the model selects it for a wallet request. If this Windsurf already reads Agent Skills, use the kasnet-wallet folder in the same directory and place it at .agents\skills\kasnet-wallet.

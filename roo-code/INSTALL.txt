@@ -1,0 +1,1 @@
+Copy kasnet-wallet.md to .roo\rules\kasnet-wallet.md in the project.

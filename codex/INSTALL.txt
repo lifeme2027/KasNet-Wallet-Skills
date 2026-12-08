@@ -1,0 +1,1 @@
+Copy the kasnet-wallet folder to %USERPROFILE%\.agents\skills\kasnet-wallet. The older path %USERPROFILE%\.codex\skills\kasnet-wallet also works.

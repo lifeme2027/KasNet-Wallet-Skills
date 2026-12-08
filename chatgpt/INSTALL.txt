@@ -1,0 +1,1 @@
+In the ChatGPT desktop app, import the kasnet-wallet folder as a skill. If the web app only has a custom GPT instructions field, paste the body of SKILL.md into that field.
